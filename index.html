@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Sugestões de Presentes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="formulario">
+      <h1>Sugestões de Presentes</h1>
+      <form id="gift-form">
+        <label>Nome:</label>
+        <input type="text" name="nome" required>
+
+        <label>Ocasião:</label>
+        <input type="text" name="ocasiao" required>
+
+        <label>Parentesco:</label>
+        <input type="text" name="parentesco" required>
+
+        <label>Idade:</label>
+        <select name="idade" required>
+          <option value="">Selecione...</option>
+          <option value="0-4">0-4 anos</option>
+          <option value="5-7">5-7 anos</option>
+          <option value="8-11">8-11 anos</option>
+          <option value="12-14">12-14 anos</option>
+          <option value="15-17">15-17 anos</option>
+          <option value="18+">18 ou mais</option>
+        </select>
+
+        <label>Gênero:</label>
+        <select name="genero" required>
+          <option value="">Selecione...</option>
+          <option value="Masculino">Masculino</option>
+          <option value="Feminino">Feminino</option>
+          <option value="Outros">Outros</option>
+        </select>
+
+        <label>Observação:</label>
+        <textarea name="observacao" rows="3" placeholder="Escreva algo..."></textarea>
+
+        <button type="submit">Gerar Sugestão</button>
+      </form>
+
+      <h3>Resposta da IA:</h3>
+      <p id="resposta"></p>
+    </div>
+
+    <div class="imagem">
+      <img src="cuteteddybear.png" alt="Ursinho fofo">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

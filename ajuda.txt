@@ -1,0 +1,25 @@
+Passo a Passo:
+
+1	Instalar o Node.js	Baixe e instale a versão LTS do Node.js em nodejs.org.
+
+2	Criar a Pasta do Projeto	Crie uma pasta vazia e abra-a no VS Code.
+3	Inicializar o Projeto	Abra o terminal do VS Code e execute: npm init -y (Cria o arquivo package.json).
+4	Instalar Dependências	Instale as bibliotecas necessárias para o servidor:
+		npm install express @google/genai dotenv cors
+5	Criar Chave de API	Crie sua chave gratuita no Google AI Studio.(https://aistudio.google.com/api-keys)
+6	Configurar a Chave (Segurança)	Crie o arquivo .env na raiz do projeto e insira sua chave:
+		GEMINI_API_KEY=SUA_CHAVE_COMPLETA_AQUI
+
+7 - Executar node server.js
+
+
+Em algumas sistemas sera necessário Executar no powershell:
+set-executionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+E no terminal do Vscode ou no prompt do windows dentro da pasta do seu aplicativo executar:
+npm install
+npm init -y 
+npm install express @google/genai dotenv cors
+node server.js
+
+

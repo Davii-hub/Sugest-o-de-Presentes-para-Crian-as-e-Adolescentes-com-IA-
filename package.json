@@ -1,0 +1,21 @@
+{
+  "name": "sugestoes-presentes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "sistema-ia/server.js",
+  "scripts": {
+    "start": "node sistema-ia/server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "node-fetch": "2.6.7"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
