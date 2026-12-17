@@ -1,2 +1,14 @@
-# Sugestão de Presentes para Crianças e Adolescentes com IA
- O sistema foi desenvolvido como parte de uma atividade acadêmica da faculdade e tem como objetivo auxiliar na escolha de presentes para crianças e adolescentes. Nele, o usuário informa alguns dados e preferências, e a plataforma utiliza essas informações para gerar sugestões de presentes adequadas à idade e ao perfil de cada pessoa.
+# 🎁 Sistema de Sugestão de Presentes
+
+Sistema desenvolvido para sugerir presentes para crianças e adolescentes com base nas informações e preferências fornecidas pelo usuário.
+
+## 🎯 Objetivo
+Facilitar a escolha de presentes por meio de sugestões personalizadas.
+
+## 📌 Funcionalidades
+- Cadastro de informações.
+- Análise das preferências.
+- Sugestões de presentes de acordo com o perfil.
+
+## 🎓 Desenvolvimento
+Projeto desenvolvido como atividade acadêmica da faculdade.
